@@ -77,6 +77,13 @@ a { color: var(--azul-claro); }
   font-size: 15px;
 }
 .menu a:hover { color: var(--texto); }
+.menu a.idioma {
+  padding: 0 8px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  font-family: "Rajdhani", sans-serif;
+  letter-spacing: 1px;
+}
 
 /* ---------- Hero ---------- */
 .hero { padding: 72px 0 56px; }
@@ -344,6 +351,49 @@ a { color: var(--azul-claro); }
 }
 .rodape a { color: var(--texto-suave); }
 .rodape a:hover { color: var(--texto); }
+
+/* ---------- Selo "Em breve" ----------
+   Ativado pela classe "em-breve-ativo" no <article class="jogo">.
+   Sem a classe: selo e aviso somem e o botão do Google Play aparece. */
+.jogo-banner { position: relative; }
+.selo-em-breve,
+.tag-em-breve,
+.aviso-em-breve { display: none; }
+.em-breve-ativo .selo-em-breve {
+  display: block;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--laranja);
+  color: #1f1200;
+  font-family: "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+.em-breve-ativo .tag-em-breve { display: inline-block; background: var(--laranja); color: #1f1200; }
+.em-breve-ativo .botao-play { display: none; }
+.em-breve-ativo .aviso-em-breve {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 12px 18px;
+  border: 1px dashed rgba(255, 138, 31, 0.55);
+  border-radius: 12px;
+  background: rgba(255, 138, 31, 0.08);
+  color: var(--texto-suave);
+}
+.aviso-em-breve svg { color: var(--laranja); flex-shrink: 0; }
+.aviso-em-breve b { color: var(--texto); }
+@media (max-width: 760px) {
+  .em-breve-ativo .selo-em-breve { top: 10px; right: 10px; font-size: 13px; padding: 4px 12px; }
+}
 
 /* ---------- Celular ---------- */
 @media (max-width: 760px) {

@@ -14,6 +14,8 @@
   <meta property="og:url" content="https://bobeierlabs.github.io/">
   <meta property="og:image" content="https://bobeierlabs.github.io/imagens/VerticalOps/grafico-destaque-1024x500.png">
 
+  <link rel="alternate" hreflang="pt-BR" href="https://bobeierlabs.github.io/">
+  <link rel="alternate" hreflang="en" href="https://bobeierlabs.github.io/en/">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,6 +33,7 @@
       <nav class="menu">
         <a href="#jogos">Jogos</a>
         <a href="#sobre">Sobre</a>
+        <a class="idioma" href="en/index.html" lang="en" title="English version">EN</a>
       </nav>
     </div>
   </header>
@@ -139,6 +142,98 @@
         </article>
         <!-- ---------- fim Vertical Ops ---------- -->
 
+        <!-- ---------- WarFlight ---------- -->
+        <!--
+          SELO "EM BREVE": enquanto o jogo não for lançado, o <article> tem a classe "em-breve-ativo".
+          No lançamento, basta apagar "em-breve-ativo" da linha abaixo:
+          o selo some e o botão do Google Play passa a aparecer no lugar do aviso.
+        -->
+        <article class="jogo em-breve-ativo" id="warflight">
+          <div class="jogo-banner">
+            <span class="selo-em-breve">Em breve</span>
+            <img src="imagens/WarFlight/pt/grafico-destaque-1024x500.png" alt="WarFlight: combate aéreo na Segunda Guerra" width="1024" height="500">
+          </div>
+
+          <div class="jogo-corpo">
+            <div class="jogo-cabecalho">
+              <img class="jogo-icone" src="imagens/WarFlight/pt/icone-512.png" alt="Ícone do WarFlight" width="96" height="96">
+              <div>
+                <h3 class="jogo-nome">WarFlight</h3>
+                <p class="jogo-tags">
+                  <span class="tag tag-amarela">Ação arcade</span>
+                  <span class="tag">Combate aéreo</span>
+                  <span class="tag tag-vermelha">2ª Guerra</span>
+                  <span class="tag">Android</span>
+                  <span class="tag tag-em-breve">Em breve</span>
+                </p>
+              </div>
+            </div>
+
+            <p class="jogo-descricao">
+              Assuma o comando de um caça da Segunda Guerra Mundial e cumpra missões atrás das linhas inimigas.
+              Enfrente esquadrilhas de caças, escape do fogo antiaéreo, bombardeie tanques, trens e pontes
+              e reabasteça em pleno voo para seguir até o alvo. Cada missão é um teste de pontaria e sangue-frio.
+            </p>
+
+            <ul class="jogo-recursos">
+              <li>Campanha com missões de combate, bombardeio e escolta</li>
+              <li>Aviões clássicos como P-51, P-47, P-38 e B-25 no hangar</li>
+              <li>Voos de dia, à noite, com chuva e neve, em vários terrenos</li>
+              <li>Desafio diário e conquistas para colecionar</li>
+            </ul>
+
+            <!-- Aparece enquanto o jogo está "em breve" -->
+            <p class="aviso-em-breve">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.2 1.9-.8 1.3L11 13V7h2v5.4z"/></svg>
+              <span><b>Em breve no Google Play.</b> O jogo está em fase final de testes.</span>
+            </p>
+
+            <!-- Aparece depois do lançamento (quando "em-breve-ativo" for removido) -->
+            <a class="botao-play" href="https://play.google.com/store/apps/details?id=com.bobeierlabs.warflight" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="28" height="28">
+                <path fill="#00d7fe" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/>
+                <path fill="#ffce00" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.9-2.2c.9-.5.9-1.8 0-2.4l-3.9-2.2z"/>
+                <path fill="#ff3a44" d="M13.4 12 3.6 22.2c.3.2.8.2 1.2 0l12-6.8L13.4 12z"/>
+                <path fill="#00f076" d="M13.4 12 16.8 8.6l-12-6.8c-.4-.2-.9-.2-1.2 0L13.4 12z"/>
+              </svg>
+              <span><small>Disponível no</small>Google Play</span>
+            </a>
+
+            <h4 class="sub-titulo">Telas do jogo</h4>
+            <div class="capturas">
+              <img src="imagens/WarFlight/pt/01-combate.png" alt="Combate aéreo contra caças inimigos" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/02-bombardeio.png" alt="Bombardeio de alvos em solo" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/03-reabastecimento.png" alt="Reabastecimento em pleno voo" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/04-noite.png" alt="Missão noturna" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/05-clima.png" alt="Voo com chuva e mau tempo" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/06-terrenos.png" alt="Diferentes terrenos" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/07-missoes.png" alt="Tela de missões da campanha" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/08-hangar.png" alt="Hangar com os aviões" width="1080" height="1920" loading="lazy">
+              <img src="imagens/WarFlight/pt/promo-retrato-1080x1920.png" alt="Arte promocional do WarFlight" width="1080" height="1920" loading="lazy">
+            </div>
+
+            <h4 class="sub-titulo">Vídeos</h4>
+            <div class="videos">
+              <div class="video video-paisagem">
+                <iframe src="https://www.youtube-nocookie.com/embed/E7suZgPte2Q" title="WarFlight: vídeo promocional" loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <div class="video video-retrato">
+                <iframe src="https://www.youtube-nocookie.com/embed/trabsvGSFRg" title="WarFlight: vídeo promocional (retrato)" loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+            <p class="videos-links">
+              Não carregou? Assista direto no YouTube:
+              <a href="https://youtu.be/E7suZgPte2Q" target="_blank" rel="noopener">vídeo promocional</a> ·
+              <a href="https://youtube.com/shorts/trabsvGSFRg" target="_blank" rel="noopener">versão Shorts</a>
+            </p>
+          </div>
+        </article>
+        <!-- ---------- fim WarFlight ---------- -->
+
         <div class="em-breve">
           <span class="em-breve-icone" aria-hidden="true">+</span>
           <p><b>Novos jogos em breve.</b> Estamos trabalhando nos próximos lançamentos.</p>
@@ -151,9 +246,9 @@
       <div class="container sobre">
         <h2 class="titulo-secao">Sobre a Bobéier Labs</h2>
         <p>
-          Somos um estúdio independente brasileiro dedicado a jogos para celular.
+          Somos um estúdio independente brasileiro dedicado a jogos e aplicativos para celular.
           Cada jogo é feito do zero, com atenção aos controles, ao ritmo e à diversão
-          de uma boa partida rápida.
+          de uma boa partida rápida. Cada aplicativo é desenvolvido pensando em facilitar tarefas doa dia a dia.
         </p>
       </div>
     </section>
