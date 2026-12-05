@@ -286,6 +286,12 @@ a { color: var(--azul-claro); }
   border: 1px solid var(--borda);
   scroll-snap-align: start;
 }
+/* Tela em paisagem: mesma altura das telas em retrato */
+.capturas img.captura-paisagem {
+  width: 632px;
+  max-width: 85vw;
+  aspect-ratio: 16 / 9;
+}
 
 /* Vídeos */
 .videos {
@@ -409,6 +415,7 @@ a { color: var(--azul-claro); }
   .jogo-icone { width: 64px; height: 64px; border-radius: 15px; }
   .jogo-nome { font-size: 26px; }
   .capturas img { width: 150px; }
+  .capturas img.captura-paisagem { width: 474px; }
   .videos { grid-template-columns: 1fr; }
   .video-retrato { width: min(300px, 100%); margin: 0 auto; }
   .menu { gap: 16px; }
