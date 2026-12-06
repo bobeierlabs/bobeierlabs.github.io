@@ -145,11 +145,13 @@
 
         <!-- ---------- Duplo Seis ---------- -->
         <!--
-          LINK DO GOOGLE PLAY: provisório. Quando o jogo for publicado,
-          troque o href do botão abaixo pelo endereço real da Play Store.
+          SELO "EM BREVE": enquanto o jogo não for lançado, o <article> tem a classe "em-breve-ativo".
+          No lançamento, basta apagar "em-breve-ativo" da linha abaixo:
+          o selo some e o botão do Google Play passa a aparecer no lugar do aviso.
         -->
-        <article class="jogo" id="duplo-seis">
+        <article class="jogo em-breve-ativo" id="duplo-seis">
           <div class="jogo-banner">
+            <span class="selo-em-breve">Em breve</span>
             <img src="imagens/DuploSeis/Duplo_Seis_recurso_grafico_1024x500.jpg" alt="Duplo Seis: o clássico dominó em uma nova experiência" width="1024" height="500">
           </div>
 
@@ -163,6 +165,7 @@
                   <span class="tag">Dominó</span>
                   <span class="tag tag-vermelha">Contra a IA</span>
                   <span class="tag">Android</span>
+                  <span class="tag tag-em-breve">Em breve</span>
                 </p>
               </div>
             </div>
@@ -181,6 +184,13 @@
               <li>Personalize cronômetro, sons, modo de pontos, tamanho da letra, aparência das peças, modo de tela (retrato ou paisagem) e idioma (português, inglês ou espanhol)</li>
             </ul>
 
+            <!-- Aparece enquanto o jogo está "em breve" -->
+            <p class="aviso-em-breve">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.2 1.9-.8 1.3L11 13V7h2v5.4z"/></svg>
+              <span><b>Em breve no Google Play.</b> O jogo está em fase final de testes.</span>
+            </p>
+
+            <!-- Aparece depois do lançamento (quando "em-breve-ativo" for removido) -->
             <a class="botao-play" href="https://play.google.com/store/apps/details?id=com.bobeierlabs.duploseis" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true" width="28" height="28">
                 <path fill="#00d7fe" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/>

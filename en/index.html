@@ -144,11 +144,12 @@
 
         <!-- ---------- Duplo Seis ---------- -->
         <!--
-          GOOGLE PLAY LINK: placeholder. When the game is published,
-          replace the button's href below with the real Play Store address.
+          "COMING SOON" BADGE: remove "em-breve-ativo" from the line below at launch
+          (same as in the Portuguese page): the badge disappears and the Google Play button shows.
         -->
-        <article class="jogo" id="duplo-seis">
+        <article class="jogo em-breve-ativo" id="duplo-seis">
           <div class="jogo-banner">
+            <span class="selo-em-breve">Coming soon</span>
             <img src="../imagens/DuploSeis/en/Duplo_Seis_recurso_grafico_1024x500.jpg" alt="Duplo Seis: the classic dominoes game in a new experience" width="1024" height="500">
           </div>
 
@@ -162,6 +163,7 @@
                   <span class="tag">Dominoes</span>
                   <span class="tag tag-vermelha">Vs. AI</span>
                   <span class="tag">Android</span>
+                  <span class="tag tag-em-breve">Coming soon</span>
                 </p>
               </div>
             </div>
@@ -180,6 +182,13 @@
               <li>Customize the timer, sounds, scoring mode, font size, tile style, screen mode (portrait or landscape) and language (Portuguese, English or Spanish)</li>
             </ul>
 
+            <!-- Shown while the game is "coming soon" -->
+            <p class="aviso-em-breve">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.2 1.9-.8 1.3L11 13V7h2v5.4z"/></svg>
+              <span><b>Coming soon to Google Play.</b> The game is in final testing.</span>
+            </p>
+
+            <!-- Shown after launch (when "em-breve-ativo" is removed) -->
             <a class="botao-play" href="https://play.google.com/store/apps/details?id=com.bobeierlabs.duploseis" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" aria-hidden="true" width="28" height="28">
                 <path fill="#00d7fe" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/>
