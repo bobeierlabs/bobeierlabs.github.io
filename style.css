@@ -432,4 +432,9 @@ a { color: var(--azul-claro); }
   .videos { grid-template-columns: 1fr; }
   .video-retrato { width: min(300px, 100%); margin: 0 auto; }
   .menu { gap: 16px; }
+  /* Topo em 2 linhas: logo + nome em cima, links embaixo */
+  .topo-linha { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 8px; row-gap: 6px; }
+  .marca span { white-space: nowrap; }
+  .menu { width: 100%; align-items: center; justify-content: center; position: relative; }
+  .menu a.idioma { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
 }
