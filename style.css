@@ -312,6 +312,19 @@ a { color: var(--azul-claro); }
 
 .videos-links { margin: 12px 0 0; font-size: 14px; color: var(--texto-suave); }
 
+/* Tutoriais (página esquilo-tutoriais.html) */
+.tutoriais {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 28px 24px;
+  margin-top: 8px;
+  align-items: end;
+}
+.tutorial .sub-titulo { margin: 0 0 12px; font-size: 18px; }
+.tutorial .video-retrato { width: 100%; }
+.tutoriais-voltar { margin: 36px 0 0; }
+.botao-tutoriais { margin: 0 0 22px; }
+
 /* Em breve */
 .em-breve {
   display: flex;
