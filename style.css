@@ -322,6 +322,7 @@ a { color: var(--azul-claro); }
 }
 .tutorial .sub-titulo { margin: 0 0 12px; font-size: 18px; }
 .tutorial .video-retrato { width: 100%; }
+.video-em-breve { display: flex; align-items: center; justify-content: center; background: var(--cartao); border: 1px dashed var(--borda); border-radius: 12px; color: var(--texto-suave); font-weight: 600; }
 .tutoriais-voltar { margin: 36px 0 0; }
 .botao-tutoriais { margin: 0 0 22px; }
 
